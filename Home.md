@@ -13,3 +13,7 @@ In addition, the Title ID can be discovered when viewing a game on the PSN Store
   https://store.playstation.com/#!/en-gb/games/grand-theft-auto-v/cid=EP1004-CUSA00411_00-GTAVDIGITALDOWNL 
 
 So, its Title ID is `CUSA00411`
+
+## Credentials
+
+Credentials are saved in your HOME directory as `.ps4-wake.credentials.json`, unless you provide a custom location (using the `-c` flag to the cli). On Linux/macOS that's just `~/.ps4-wake.credentials.json` from the Terminal. 
