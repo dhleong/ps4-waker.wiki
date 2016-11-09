@@ -1,0 +1,29 @@
+# Troubleshooting
+
+Before filing an issue, here are a few common problems and potential solutions:
+
+## "SyntaxError: Unexpected token" error
+
+You're using an older version of Nodejs. Try getting a more recent version
+
+## "ps4-waker can't see the PS4"
+
+This can have a several possible causes:
+
+### The machine you're running on has multiple network adapters
+
+The system will just "pick" one in this case, and it might not be the one you need. Use the `--bind` command line option to specify the address of the appropriate adapter. This must be the same adapter that your phone can see (at least for the first run, when getting credentials from the mobile app) *as well as* the one that can see your PS4.
+
+#### Your network is dropping UDP packets
+
+The app needs to be able to send and receive on port 987 and 997 to discover and wake the PS4, and for your phone to discover it in the initial credentials step. Make sure your router is letting these ports through.
+
+Also as part of discovery, `ps4-waker` listens by default on a random UDP port. If it is having trouble locating the PS4, and you're sure you've bound to the correct adapter using `--bind`, you may need to pick a port to listen on with `--bind-port`, and open that up on your router, as well.
+
+## ps4-waker can put the PS4 to sleep, but not wake it up
+
+Make sure you have the "Enable Turning On PS4 from Network" setting enabled in the PS4's Power Management settings
+
+## [Error: Device didn't wake in time]
+
+You may need to redo the credentials step. The credentials are stored in `~/.ps4-wake.credentials.json`, which could be `/root` if you ran it with `sudo` (check both places!). Delete this file and try again, and if it's still not cooperating, try moving the credentials from `/root` to your real home directory and running `ps4-waker` without root. See [this comment](https://github.com/dhleong/ps4-waker/issues/15#issuecomment-247224443)
