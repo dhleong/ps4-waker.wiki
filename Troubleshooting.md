@@ -14,11 +14,15 @@ This can have a several possible causes:
 
 The system will just "pick" one in this case, and it might not be the one you need. Use the `--bind` command line option to specify the address of the appropriate adapter. This must be the same adapter that your phone can see (at least for the first run, when getting credentials from the mobile app) *as well as* the one that can see your PS4.
 
-#### Your network is dropping UDP packets
+### Your network is dropping UDP packets
 
 The app needs to be able to send and receive on port 987 and 997 to discover and wake the PS4, and for your phone to discover it in the initial credentials step. Make sure your router is letting these ports through.
 
 Also as part of discovery, `ps4-waker` listens by default on a random UDP port. If it is having trouble locating the PS4, and you're sure you've bound to the correct adapter using `--bind`, you may need to pick a port to listen on with `--bind-port`, and open that up on your router, as well.
+
+### You have multiple PS4s on your network
+
+By default, `ps4-waker` commands act on the first one they see. To search for every device on your network, add a `-t <milliseconds>` timeout flag to your command and it will keep waiting. You may also use `-d` to specify the IP address of a specific machine. Check out the "Device Selection" section of the command help, either [here](https://github.com/dhleong/ps4-waker/blob/master/README.md#usage) or by running `ps4-waker -?`.
 
 ## ps4-waker can put the PS4 to sleep, but not wake it up
 
