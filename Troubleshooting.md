@@ -2,6 +2,11 @@
 
 Before filing an issue, here are a few common problems and potential solutions:
 
+## The PS App is stuck "connecting" to PS4-Waker
+
+This is normal, because we don't have the private key to encrypt responses back to the app. 
+If the `ps4-waker` cli commands work, you've done everything right!
+
 ## "SyntaxError: Unexpected token" error
 
 You're using an older version of Nodejs. Try getting a more recent version
