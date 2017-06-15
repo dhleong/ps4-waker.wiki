@@ -9,7 +9,7 @@ If the `ps4-waker` cli commands work, you've done everything right!
 
 ## "SyntaxError: Unexpected token" error
 
-You're using an older version of Nodejs. Try getting a more recent version
+You're using an older version of Nodejs. Try getting a more recent version. ps4-waker supports the latest LTS (Long Term Support) version of Node, which was version 6 at the time of writing.
 
 ## "ps4-waker can't see the PS4"
 
@@ -36,3 +36,7 @@ Make sure you have the "Enable Turning On PS4 from Network" setting enabled in t
 ## [Error: Device didn't wake in time]
 
 You may need to redo the credentials step. The credentials are stored in `~/.ps4-wake.credentials.json`, which could be `/root` if you ran it with `sudo` (check both places!). Delete this file and try again, and if it's still not cooperating, try moving the credentials from `/root` to your real home directory and running `ps4-waker` without root. See [this comment](https://github.com/dhleong/ps4-waker/issues/15#issuecomment-247224443)
+
+## `Unexpected error:21 / LOGIN_FAILED`
+
+If it looks like you successfully get credentials and correctly enter the pin code when requested, but you still get an error complaining about `LOGIN_FAILED`, you may be logging into a different account on the mobile app than you're using on the PS4. (See #51)
