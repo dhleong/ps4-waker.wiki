@@ -2,11 +2,12 @@
 
 A Title ID, as used in the `start` cli command or the `startTitle` socket function, is a unique string that identifies a PS4 application. The active Title ID should be listed when you execute `ps4-waker search` (see: `running-app-titleid`). Below is a table of some known Title IDs:
 
- App         | Title ID
--------------|----------
-Netflix      | CUSA00129
-Amazon Video | CUSA00130
-Youtube      | CUSA01015
+ App         | Region | Title ID
+-------------|--------|----------
+HBO GO       | US     | CUSA01567
+Netflix      | US     | CUSA00129
+Amazon Video | US     | CUSA00130
+Youtube      | US     | CUSA01015
 
 In addition, the Title ID can be discovered when viewing a game on the PSN Store by looking at the URL in your browser's address bar. For example, the URL for GTAV in the UK is:
 
