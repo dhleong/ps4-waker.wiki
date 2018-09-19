@@ -40,3 +40,7 @@ You may need to redo the credentials step. The credentials are stored in `~/.ps4
 ## `Unexpected error:21 / LOGIN_FAILED`
 
 If it looks like you successfully get credentials and correctly enter the pin code when requested, but you still get an error complaining about `LOGIN_FAILED`, you may be logging into a different account on the mobile app than you're using on the PS4. (See #51)
+
+## Error when connected to a VPN
+
+Your VPN is probably providing another network adapter that `ps4-waker` is trying to use, unsuccessfully. See [Multiple Networks](#the-machine-youre-running-on-has-multiple-network-adapters) above.
