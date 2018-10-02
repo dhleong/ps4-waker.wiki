@@ -35,7 +35,9 @@ Make sure you have the "Enable Turning On PS4 from Network" setting enabled in t
 
 ## [Error: Device didn't wake in time]
 
-You may need to redo the credentials step. The credentials are stored in `~/.ps4-wake.credentials.json`, which could be `/root` if you ran it with `sudo` (check both places!). Delete this file and try again, and if it's still not cooperating, try moving the credentials from `/root` to your real home directory and running `ps4-waker` without root. See [this comment](https://github.com/dhleong/ps4-waker/issues/15#issuecomment-247224443)
+If you get this error and your device doesn't wake up, you may need to redo the credentials step. The credentials are stored in `~/.ps4-wake.credentials.json`, which could be `/root` if you ran it with `sudo` (check both places!). Delete this file and try again, and if it's still not cooperating, try moving the credentials from `/root` to your real home directory and running `ps4-waker` without root. See [this comment](https://github.com/dhleong/ps4-waker/issues/15#issuecomment-247224443)
+
+If you get this error *even though* your device wakes up, `ps4-waker` might just be a bit too impatient for your device/network. If your PS4 wakes up and just shows the "Press PS button on your controller" screen, try using the `--timeout` / `-t` flag to have `ps4-waker` wait a bit longer. For example, `--timeout 60000` will make it wait for 60 seconds, which seems to work for most people experiencing this issue.
 
 ## `Unexpected error:21 / LOGIN_FAILED`
 
