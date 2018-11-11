@@ -43,6 +43,10 @@ If you get this error *even though* your device wakes up, `ps4-waker` might just
 
 If it looks like you successfully get credentials and correctly enter the pin code when requested, but you still get an error complaining about `LOGIN_FAILED`, you may be logging into a different account on the mobile app than you're using on the PS4. (See #51)
 
+## `LOGIN_MGR_BUSY` Error
+
+This is most commonly caused by having a keyboard and/or mouse plugged into your PS4. This seems to happen with the official PS app as well, so unfortunately it's probably a firmware issue. Unplugging the devices in question should make things work again, however! (See #98)
+
 ## Error when connected to a VPN
 
 Your VPN is probably providing another network adapter that `ps4-waker` is trying to use, unsuccessfully. See [Multiple Networks](#the-machine-youre-running-on-has-multiple-network-adapters) above.
