@@ -8,6 +8,7 @@ HBO GO       | US     | CUSA01567
 Netflix      | US     | CUSA00129
 Amazon Video | US     | CUSA00130
 Youtube      | US     | CUSA01015
+Plex         | US     | CUSA01850
 
 In addition, the Title ID can be discovered when viewing a game on the PSN Store by looking at the URL in your browser's address bar. For example, the URL for GTAV in the UK is:
 
