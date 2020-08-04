@@ -11,6 +11,12 @@ If the `ps4-waker` cli commands work, you've done everything right!
 
 You're using an older version of Nodejs. Try getting a more recent version. ps4-waker supports the latest LTS (Long Term Support) version of Node, which was version 6 at the time of writing.
 
+## "The Second Screen App can't see ps4-waker"
+
+If you're on Windows, you may need to set your network to be a Private Network instead of Public Network.
+
+Check out this help ticket for more ideas: https://github.com/dhleong/ps4-waker/issues/112
+
 ## "ps4-waker can't see the PS4"
 
 This can have a several possible causes:
