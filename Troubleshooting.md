@@ -38,6 +38,9 @@ Also as part of discovery, `ps4-waker` listens by default on a random UDP port. 
 
 By default, `ps4-waker` commands act on the first one they see. To search for every device on your network, add a `-t <milliseconds>` timeout flag to your command and it will keep waiting. You may also use `-d` to specify the IP address of a specific machine. Check out the "Device Selection" section of the command help, either [here](https://github.com/dhleong/ps4-waker/blob/master/README.md#usage) or by running `ps4-waker -?`.
 
+### Docker can't broadcast to the network
+To run this lib in docker, you'll need `--network host` set. This command however is only valid in a Linux host and won't work for Mac or Windows as of writing.
+
 ## ps4-waker can put the PS4 to sleep, but not wake it up
 
 Make sure you have the "Enable Turning On PS4 from Network" setting enabled in the PS4's Power Management settings
