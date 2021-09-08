@@ -17,6 +17,7 @@ If you're on Windows, you may need to set your network to be a Private Network i
 
 Check out these help tickets for more ideas: 
 
+- [Update firewall rules for Windows](https://github.com/dhleong/ps4-waker/issues/162)
 - https://github.com/dhleong/ps4-waker/issues/112
 - https://github.com/dhleong/ps4-waker/issues/151
 
